@@ -26,13 +26,13 @@
 [![Build](https://github.com/M1ST0R/hethereau-hobbies-tool/actions/workflows/build.yml/badge.svg)](https://github.com/M1ST0R/hethereau-hobbies-tool/actions/workflows/build.yml)
 [![Latest release](https://img.shields.io/github/v/release/M1ST0R/hethereau-hobbies-tool?style=flat&color=8B7CFF)](https://github.com/M1ST0R/hethereau-hobbies-tool/releases)
 
-A modular desktop toolkit for automating repetitive activities in **Neverness to Everness**. Built with Python and PySide6 / Qt Quick (QML), with OCR, window-aware input and a live control dashboard
+A modular toolkit for automating repetitive activities in **Neverness to Everness**. The desktop app uses Python and PySide6 / Qt Quick (QML) with OCR. Desktop mouse and keyboard actions use global PyAutoGUI input, not window-bound input, and automation requires a 16:9 game client area (±2% tolerance).
 
 ### [ProCraft — Community Localization](https://github.com/M1ST0R/procraft_localization)
 [![Build](https://github.com/M1ST0R/procraft_localization/actions/workflows/desktop-build.yml/badge.svg)](https://github.com/M1ST0R/procraft_localization/actions/workflows/desktop-build.yml)
 [![Latest release](https://img.shields.io/github/v/release/M1ST0R/procraft_localization?style=flat&color=8B7CFF)](https://github.com/M1ST0R/procraft_localization/releases)
 
-A community localization proposal for ProCraft: a documented language-pack format, contributor guidance and a foundation for user-created translations
+A fork of ProCraft with two separate editions: **main** includes the built-in English/Russian UI, the Language Manager for community packs and the in-app Hub; **russian** is a standalone Russian edition without the Language Manager. The project provides Windows/Linux desktop builds and installers, plus Android APK builds through GitHub Actions and Releases.
 
 ### [Pivot — Startup Tycoon](https://github.com/M1ST0R/startup_tycoon)
 A browser-based management game about growing one IT startup: hire a team, develop a product, attract customers and keep the company financially healthy
@@ -43,7 +43,8 @@ A browser-based management game about growing one IT startup: hire a team, devel
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=222222" alt="JavaScript">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Qt%20%2F%20QML-41CD52?style=flat&logo=qt&logoColor=white" alt="Qt and QML">
@@ -58,12 +59,15 @@ A browser-based management game about growing one IT startup: hire a team, devel
 
 I’m especially interested in connecting these areas to build software that is useful, reliable and pleasant to use
 
-## 📊 GitHub at a glance
+## 📊 Project stack
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=M1ST0R&show_icons=true&hide_border=true&bg_color=1A1B2E&title_color=9CDAF2&icon_color=9C83FF&text_color=D7DEEF&rank_icon=github" alt="M1ST0R GitHub statistics">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M1ST0R&layout=compact&hide_border=true&bg_color=1A1B2E&title_color=9CDAF2&text_color=D7DEEF&langs_count=6" alt="Most used languages">
-</p>
+| Project | Verified source stack |
+|---|---|
+| **Hethereau Hobbies Tool** | Python, Kotlin, PySide6 / Qt Quick (QML) |
+| **ProCraft fork** | Rust, Kotlin |
+| **Pivot** | JavaScript, Node.js, SQLite |
+
+The language badges above reflect languages present in the project source; Java is not listed because no Java source was found.
 
 ---
 
