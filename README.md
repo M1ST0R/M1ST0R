@@ -45,6 +45,7 @@ A browser-based management game about growing one IT startup: hire a team, devel
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white" alt="Swift">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=222222" alt="JavaScript">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Qt%20%2F%20QML-41CD52?style=flat&logo=qt&logoColor=white" alt="Qt and QML">
@@ -64,7 +65,7 @@ I’m especially interested in connecting these areas to build software that is 
 | Project | Verified source stack |
 |---|---|
 | **Hethereau Hobbies Tool** | Python, Kotlin, PySide6 / Qt Quick (QML) |
-| **ProCraft fork** | Rust, Kotlin |
+| **ProCraft fork** | Rust, Kotlin, Swift |
 | **Pivot** | JavaScript, Node.js, SQLite |
 
 The language badges above reflect languages present in the project source; Java is not listed because no Java source was found.
