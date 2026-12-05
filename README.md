@@ -68,7 +68,6 @@ I’m especially interested in connecting these areas to build software that is 
 | **ProCraft fork** | Rust, Kotlin, Swift |
 | **Pivot** | JavaScript, Node.js, SQLite |
 
-The language badges above reflect languages present in the project source; Java is not listed because no Java source was found.
 
 ---
 
